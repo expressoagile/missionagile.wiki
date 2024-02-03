@@ -61,7 +61,7 @@ M présentait le fait qu'il n'avait jamais réussi à avoir le budget du client,
 
 "L'argent" peut faire l'objet d'un Ice Breaker original. On parle argent avant même les présentations mutuelles. Ca coupe court si vous sentez qu'aucun marge de négo est possible.
 
-Attention au TJM bas : les intermédiaires ont meilleur temps de placer des TJM élevés.
+Attention au TJM bas : les intermédiaires préfèrent placer des TJM élevés (cf leur commission est proportionnelle à votre TJM).
 
 Conseil de livre : [Ne coupez jamais la poire en deux (Chris Voss).](https://misterfanjo.com/index.php/2022/04/29/ne-coupez-jamais-la-poire-en-deux-chris-voss-resume/)
 
