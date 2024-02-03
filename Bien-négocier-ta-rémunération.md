@@ -63,7 +63,7 @@ M présentait le fait qu'il n'avait jamais réussi à avoir le budget du client,
 
 Attention au TJM bas : les intermédiaires ont meilleur temps de placer des TJM élevés.
 
-Conseil de livre : "Ne coupez jamais la poire en deux"
+Conseil de livre : [Ne coupez jamais la poire en deux (Chris Voss).](https://misterfanjo.com/index.php/2022/04/29/ne-coupez-jamais-la-poire-en-deux-chris-voss-resume/).
 
 # Conclusion
 Le naturel ne vient qu'avec la répétition.
