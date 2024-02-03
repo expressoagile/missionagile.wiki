@@ -3,7 +3,7 @@
 Compte-rendu par le Scrum Master [Valentin Bloche.](https://www.linkedin.com/in/valentinbloche-scrummaster/)
 
 # Le vrai prix du marché : c'est le vôtre !
-Ce n'est pas le marché qui dicte la rém', mais votre capacite de négociation et le budget du projet du client
+Ce n'est pas le marché qui dicte la rém', mais [votre capacité de négociation](https://des-livres-pour-changer-de-vie.com/ne-coupez-jamais-la-poire-en-deux/) et le budget du projet du client
 
 🌐 Peu de recruteurs vont fouiller le marché pour trouver les TJM. A part si ils sont particulièrement choqués par votre devis.
 
@@ -63,7 +63,8 @@ M présentait le fait qu'il n'avait jamais réussi à avoir le budget du client,
 
 Attention au TJM bas : les intermédiaires ont meilleur temps de placer des TJM élevés.
 
-Conseil de livre : [Ne coupez jamais la poire en deux (Chris Voss).](https://misterfanjo.com/index.php/2022/04/29/ne-coupez-jamais-la-poire-en-deux-chris-voss-resume/).
+Conseil de livre : [Ne coupez jamais la poire en deux (Chris Voss).](https://misterfanjo.com/index.php/2022/04/29/ne-coupez-jamais-la-poire-en-deux-chris-voss-resume/)
+
 
 # Conclusion
 Le naturel ne vient qu'avec la répétition.
